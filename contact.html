@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | AppleStore</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* Header */
+header {
+    background: #ffffff;
+    padding: 15px 50px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 20px;
+    color: #555;
+}
+
+nav a:hover {
+    color: black;
+}
+
+/* Top Banner */
+.contact-hero {
+    text-align: center;
+    padding: 80px 20px 40px;
+    background: linear-gradient(to right, #ffffff, #eef2f7);
+}
+
+.contact-hero h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.contact-hero p {
+    color: #555;
+}
+
+/* Main Section */
+.contact-wrapper {
+    max-width: 1100px;
+    margin: 50px auto;
+    display: flex;
+    gap: 50px;
+    padding: 0 60px;
+}
+
+/* Form */
+.form-section {
+    flex: 1.2;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.form-section input,
+.form-section textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-section textarea {
+    height: 130px;
+    resize: none;
+}
+
+.form-section button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-section button:hover {
+    background: #333;
+}
+
+/* Info Section */
+.info-section {
+    flex: 1;
+    padding: 20px;
+}
+
+.info-box {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+}
+
+.info-box h3 {
+    margin-top: 0;
+}
+
+.info-box p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    margin-top: 60px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .contact-wrapper {
+        flex-direction: column;
+        padding: 0 30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AppleStore</div>
+    <nav>
+        <a href="products.html">Shop</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<div class="contact-hero">
+    <h1>We’d Love to Hear From You</h1>
+    <p>Reach out for product support, orders, or general inquiries.</p>
+</div>
+
+<!-- Main Section -->
+<div class="contact-wrapper">
+
+    <!-- Contact Form -->
+    <div class="form-section">
+        <h2>Send a Message</h2>
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea placeholder="Write your message here..." required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="info-section">
+
+        <div class="info-box">
+            <h3>Email Support</h3>
+            <p>support@applestore.com</p>
+        </div>
+
+        <div class="info-box">
+            <h3>Call Us</h3>
+            <p>+91 98765 43210</p>
+        </div>
+
+        <div class="info-box">
+            <h3>Office Location</h3>
+            <p>Bangalore, India</p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+© 2026 AppleStore | All Rights Reserved
+</footer>
+
+</body>
+</html>
